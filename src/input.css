@@ -1,0 +1,19 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+body {
+    background: white;
+}
+/* .navbar-burger span {
+    color: black;
+} */
+.navbar-burger {
+    margin-inline-start: 0 !important;
+}
+@media screen and (min-width: 1024px) {
+    .navbar-burger {
+        display: block !important;
+        margin-inline-start: 0 !important;
+    }
+}
